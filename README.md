@@ -13,26 +13,26 @@
 
 ---
 
-### 👁 Sobre mim
+### 𝨔 Sobre mim
 - Trabalho como **Full Stack Developer**, com foco em back-end: APIs bem arquitetadas e testadas
 - Estudo **Engenharia da Computação** na Universidade São Francisco
 - Tenho projetos próprios, com mais detalhes em [luizbarel.com.br/about](https://luizbarel.com.br/about)
 
-### 📚 Estudando agora
+###  📚 Estudando agora
 - **System Design**
 - Lendo **O Programador Pragmático**
 
-### 🛠️ Tecnologias
+###  🛠️ Tecnologias
 <p>
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,nestjs,git,github,docker,vercel" />
 </p>
 
-### 🤖 IA no dia a dia
+###  🤖 IA no dia a dia
 - Agents de código: **Claude Code**, **Codex** etc.
 - Skills, **MCP** e plugins
 - Fluxo de desenvolvimento com **SDD** (Spec-Driven Development)
 
-### 🚀 Projetos
+###  🚀 Projetos
 | Projeto | Descrição |
 |---|---|
 | [luizbarel.com.br](https://luizbarel.com.br/) | Blog e portfólio com busca, comentários e painel admin |
@@ -40,7 +40,7 @@
 | [input-generator](https://github.com/LuizBarel/input-generator) | Extensão do Chrome que insere dados fake (CPF, CNPJ, email) em formulários |
 | [Pinhalzinho Poços Artesianos](https://www.pinhalzinhopocos.com.br/) | Landing page freelance, do layout ao deploy |
 
-### 📫 Contato
+###  👁️‍🗨️ Contato
 <p>
   <a href="https://www.linkedin.com/in/luiz-barel-58570429b/">LinkedIn</a> ·
   <a href="mailto:luizricardo.c.barel@gmail.com">Email</a> ·
