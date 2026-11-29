@@ -13,7 +13,7 @@
 
 ---
 
-### 👨‍💻 Sobre mim
+### 👁 Sobre mim
 - Trabalho como **Full Stack Developer**, com foco em back-end: APIs bem arquitetadas e testadas
 - Estudo **Engenharia da Computação** na Universidade São Francisco
 - Tenho projetos próprios, com mais detalhes em [luizbarel.com.br/about](https://luizbarel.com.br/about)
